@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Powershell.Tests": {
+      "executablePath": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+      "commandName": "Executable",
+      "commandLineArgs": "-noexit -command & { import-module .\\\\Powershell.Tests.dll -Verbose }; New-PSDrive -PSProvider Solid -Name Solid -Credential (New-Object -TypeName System.Management.Automation.PSCredential -ArgumentList \"CLIENT_ID\", (ConvertTo-SecureString -String \"CLIENT_SECRET\" -AsPlainText -Force)) -Root STORAGE_URI -OidcUri OIDC_URI; cd Solid:"
+    }
+  }
+}

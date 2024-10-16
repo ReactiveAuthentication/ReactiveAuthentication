@@ -1,0 +1,11 @@
+﻿using Microsoft.Extensions.Options;
+using System.Net.Http;
+using System.Threading;
+using System.Threading.Tasks;
+
+namespace OAuth;
+
+public class UriAsKeyOptionsResolver<T>(IOptionsMonitor<T> options) : IOptionsResolver<T>
+{
+    Task<T> IOptionsResolver<T>.ResolveAsync(HttpRequestMessage request, CancellationToken _) => Task.FromResult(options.Get(request.RequestUri.ToString()));
+}

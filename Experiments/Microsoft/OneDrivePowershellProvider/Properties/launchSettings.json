@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "OneDrivePowershellProvider": {
+      "executablePath": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+      "commandName": "Executable",
+      "commandLineArgs": "-noexit -command & { import-module .\\\\OneDrivePowershellProvider.dll -Verbose }; New-PSDrive -PSProvider OneDrive -Name OneDrive -UseEnvironmentVariables -Root \"\\\\\"; cd OneDrive:"
+    }
+  }
+}
