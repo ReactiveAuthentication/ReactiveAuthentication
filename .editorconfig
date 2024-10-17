@@ -12,7 +12,7 @@ dotnet_style_qualification_for_event = false
 dotnet_diagnostic.IDE0058.severity = none
 
 # IDE0073: Require file header
-file_header_template = This file is licensed to you under the MIT License.
+file_header_template = Licensed under the MIT License. See LICENSE in the project root for license information.
 dotnet_diagnostic.IDE0073.severity = error
 
 [*]
