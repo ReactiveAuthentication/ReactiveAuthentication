@@ -1,4 +1,6 @@
-﻿using OAuth;
+﻿// This file is licensed to you under the MIT License.
+
+using OAuth;
 using ReactiveAuthentication;
 using System.Net;
 

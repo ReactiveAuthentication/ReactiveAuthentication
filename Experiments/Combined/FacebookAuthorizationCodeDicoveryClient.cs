@@ -1,4 +1,6 @@
-﻿using Microsoft.IdentityModel.Protocols.OpenIdConnect;
+﻿// This file is licensed to you under the MIT License.
+
+using Microsoft.IdentityModel.Protocols.OpenIdConnect;
 using OAuth;
 
 public class FacebookAuthorizationCodeDicoveryClient : IDiscoveryClient

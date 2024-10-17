@@ -1,4 +1,6 @@
-﻿namespace System.Runtime.CompilerServices;
+﻿// This file is licensed to you under the MIT License.
+
+namespace System.Runtime.CompilerServices;
 
 internal class IsExternalInit
 {

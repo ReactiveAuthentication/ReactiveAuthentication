@@ -1,4 +1,6 @@
-﻿namespace System.Net.Http;
+﻿// This file is licensed to you under the MIT License.
+
+namespace System.Net.Http;
 
 public static class UriExtensions
 {

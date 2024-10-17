@@ -1,4 +1,6 @@
-﻿using Microsoft.IdentityModel.JsonWebTokens;
+﻿// This file is licensed to you under the MIT License.
+
+using Microsoft.IdentityModel.JsonWebTokens;
 using Microsoft.IdentityModel.Tokens;
 using System;
 using System.Collections.Generic;

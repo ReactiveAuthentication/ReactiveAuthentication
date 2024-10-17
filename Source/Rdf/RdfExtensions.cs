@@ -1,4 +1,6 @@
-﻿using System.IO;
+﻿// This file is licensed to you under the MIT License.
+
+using System.IO;
 using System.Threading.Tasks;
 using VDS.RDF;
 

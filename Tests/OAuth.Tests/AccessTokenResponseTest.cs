@@ -1,4 +1,6 @@
-﻿using System.Reflection;
+﻿// This file is licensed to you under the MIT License.
+
+using System.Reflection;
 
 namespace OAuth.Tests;
 

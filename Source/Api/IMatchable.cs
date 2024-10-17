@@ -1,4 +1,6 @@
-﻿namespace Api;
+﻿// This file is licensed to you under the MIT License.
+
+namespace Api;
 
 public interface IMatchable<T>
 {

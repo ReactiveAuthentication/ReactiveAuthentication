@@ -1,4 +1,6 @@
-﻿using Github;
+﻿// This file is licensed to you under the MIT License.
+
+using Github;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;

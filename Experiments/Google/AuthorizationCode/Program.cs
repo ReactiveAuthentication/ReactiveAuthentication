@@ -1,4 +1,6 @@
-﻿using GoogleApi;
+﻿// This file is licensed to you under the MIT License.
+
+using GoogleApi;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;

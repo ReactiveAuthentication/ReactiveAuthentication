@@ -1,4 +1,6 @@
-﻿using System.Collections.Generic;
+﻿// This file is licensed to you under the MIT License.
+
+using System.Collections.Generic;
 
 namespace OAuth;
 

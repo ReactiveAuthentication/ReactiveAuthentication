@@ -1,4 +1,6 @@
-﻿namespace Uma;
+﻿// This file is licensed to you under the MIT License.
+
+namespace Uma;
 
 public static class Vocabulary
 {

@@ -1,4 +1,6 @@
-﻿using Api;
+﻿// This file is licensed to you under the MIT License.
+
+using Api;
 using Microsoft.Extensions.Caching.Memory;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
 using ReactiveAuthentication;

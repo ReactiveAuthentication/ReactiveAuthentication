@@ -1,4 +1,6 @@
-﻿using ReactiveAuthentication;
+﻿// This file is licensed to you under the MIT License.
+
+using ReactiveAuthentication;
 
 namespace GoogleApi;
 

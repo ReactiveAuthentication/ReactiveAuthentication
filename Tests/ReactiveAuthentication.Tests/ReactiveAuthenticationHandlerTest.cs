@@ -1,4 +1,6 @@
-﻿using Microsoft.Extensions.Caching.Memory;
+﻿// This file is licensed to you under the MIT License.
+
+using Microsoft.Extensions.Caching.Memory;
 using Moq.Protected;
 using System.Linq.Expressions;
 using System.Net;

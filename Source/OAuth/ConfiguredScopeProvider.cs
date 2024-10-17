@@ -1,4 +1,6 @@
-﻿using Api;
+﻿// This file is licensed to you under the MIT License.
+
+using Api;
 using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;

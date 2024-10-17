@@ -1,3 +1,5 @@
+// This file is licensed to you under the MIT License.
+
 using DPoP;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;

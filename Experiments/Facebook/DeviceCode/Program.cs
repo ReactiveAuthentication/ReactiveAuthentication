@@ -1,4 +1,6 @@
-﻿using FacebookGraph;
+﻿// This file is licensed to you under the MIT License.
+
+using FacebookGraph;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;

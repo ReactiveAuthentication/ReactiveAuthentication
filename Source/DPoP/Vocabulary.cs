@@ -1,4 +1,6 @@
-﻿namespace DPoP;
+﻿// This file is licensed to you under the MIT License.
+
+namespace DPoP;
 
 public static class Vocabulary
 {

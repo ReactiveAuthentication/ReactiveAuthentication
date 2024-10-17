@@ -1,4 +1,6 @@
-﻿using System;
+﻿// This file is licensed to you under the MIT License.
+
+using System;
 using System.Diagnostics;
 using System.IO;
 using System.Net;

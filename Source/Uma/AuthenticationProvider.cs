@@ -1,4 +1,6 @@
-﻿using Api;
+﻿// This file is licensed to you under the MIT License.
+
+using Api;
 using DPoP;
 using Microsoft.Identity.Client;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;

@@ -1,4 +1,6 @@
-﻿using Microsoft.Extensions.Options;
+﻿// This file is licensed to you under the MIT License.
+
+using Microsoft.Extensions.Options;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;

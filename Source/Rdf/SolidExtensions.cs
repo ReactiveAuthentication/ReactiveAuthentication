@@ -1,4 +1,6 @@
-﻿using Rdf;
+﻿// This file is licensed to you under the MIT License.
+
+using Rdf;
 
 namespace VDS.RDF;
 

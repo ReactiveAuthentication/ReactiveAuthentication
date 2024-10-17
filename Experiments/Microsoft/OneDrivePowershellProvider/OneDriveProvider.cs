@@ -1,4 +1,6 @@
-﻿using Microsoft.Extensions.Configuration;
+﻿// This file is licensed to you under the MIT License.
+
+using Microsoft.Extensions.Configuration;
 using Microsoft.Graph;
 using Microsoft.Graph.Models;
 using Microsoft.Graph.Models.ODataErrors;

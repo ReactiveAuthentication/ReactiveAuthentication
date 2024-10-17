@@ -1,4 +1,6 @@
-﻿using Microsoft.Extensions.Options;
+﻿// This file is licensed to you under the MIT License.
+
+using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
 using Moq.Protected;
 using ReactiveAuthentication;

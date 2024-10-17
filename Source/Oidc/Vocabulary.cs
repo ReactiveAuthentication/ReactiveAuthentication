@@ -1,4 +1,6 @@
-﻿namespace Oidc;
+﻿// This file is licensed to you under the MIT License.
+
+namespace Oidc;
 
 public static class Vocabulary
 {

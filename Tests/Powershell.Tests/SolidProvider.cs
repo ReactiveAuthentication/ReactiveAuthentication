@@ -1,4 +1,6 @@
-﻿using OAuth;
+﻿// This file is licensed to you under the MIT License.
+
+using OAuth;
 using System.Management.Automation;
 using System.Management.Automation.Provider;
 using System.Runtime.InteropServices;
