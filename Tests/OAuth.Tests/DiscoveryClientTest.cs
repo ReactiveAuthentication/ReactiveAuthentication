@@ -1,4 +1,6 @@
-﻿using FluentAssertions.Equivalency;
+﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
+
+using FluentAssertions.Equivalency;
 using Microsoft.Extensions.Caching.Memory;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;

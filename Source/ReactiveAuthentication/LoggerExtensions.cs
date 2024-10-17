@@ -1,4 +1,6 @@
-﻿using Microsoft.Extensions.Logging;
+﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
+
+using Microsoft.Extensions.Logging;
 using System;
 using static Microsoft.Extensions.Logging.LogLevel;
 

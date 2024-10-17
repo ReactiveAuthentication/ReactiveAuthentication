@@ -1,4 +1,6 @@
-﻿using Microsoft.Extensions.Options;
+﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
+
+using Microsoft.Extensions.Options;
 using OAuth;
 
 public class UriAndAuthenticatorOptionsResolver<T>(IOptionsMonitor<T> options) : IOptionsResolver<T>

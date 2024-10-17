@@ -1,4 +1,6 @@
-﻿using OAuth;
+﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
+
+using OAuth;
 using System.Management.Automation;
 using System.Management.Automation.Provider;
 using System.Runtime.InteropServices;

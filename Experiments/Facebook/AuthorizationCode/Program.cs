@@ -1,4 +1,6 @@
-﻿using FacebookGraph;
+﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
+
+using FacebookGraph;
 using FacebookGraphAuthorizationCode;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;

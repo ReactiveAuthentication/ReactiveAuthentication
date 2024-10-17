@@ -1,4 +1,6 @@
-﻿using Github;
+﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
+
+using Github;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;

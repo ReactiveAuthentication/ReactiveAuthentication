@@ -1,4 +1,6 @@
-﻿using Api;
+﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
+
+using Api;
 using Microsoft.IdentityModel.Tokens;
 using System.Collections.Generic;
 

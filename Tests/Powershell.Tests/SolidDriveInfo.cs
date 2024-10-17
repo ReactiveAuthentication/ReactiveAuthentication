@@ -1,4 +1,6 @@
-﻿using DPoP;
+﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
+
+using DPoP;
 using Microsoft.Extensions.Caching.Memory;
 using Microsoft.Extensions.Http.Logging;
 using Microsoft.Extensions.Logging;

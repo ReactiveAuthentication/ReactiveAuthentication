@@ -1,4 +1,6 @@
-﻿using Oidc;
+﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
+
+using Oidc;
 using System;
 using System.Net.Http;
 using System.Threading;
