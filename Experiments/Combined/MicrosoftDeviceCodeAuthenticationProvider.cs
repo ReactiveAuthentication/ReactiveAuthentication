@@ -9,7 +9,7 @@ class MicrosoftDeviceCodeAuthenticationProvider(HttpClient client, IDiscoveryCli
 {
     public async override Task<bool> MatchesAsync(HttpRequestMessage request, Challenge _, CancellationToken __) =>
         request.RequestUri == new Uri("https://graph.microsoft.com/v1.0/users")
-        && request.Options.TryGetValue(new HttpRequestOptionsKey<string>("Authenticator"), out var authenticator) 
+        && request.Options.TryGetValue(new HttpRequestOptionsKey<string>("Authenticator"), out var authenticator)
         && authenticator == "DeviceCode";
 
     public async override Task<bool> IsOkAsync(HttpResponseMessage response, CancellationToken _) =>

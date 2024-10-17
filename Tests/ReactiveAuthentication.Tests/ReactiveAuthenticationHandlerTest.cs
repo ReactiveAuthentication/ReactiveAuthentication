@@ -156,8 +156,8 @@ public class ReactiveAuthenticationHandlerTest
         var authenticator = Authenticator(matches: true, upgraded: upgradedRequest, isOk: true);
         var handler = new ReactiveAuthenticationHandler([authenticator.Object], [extractor.Object], [], default);
 
-        var response = await Send(handler, out var innerHandler, 
-            (originalRequest, responseOfOriginal), 
+        var response = await Send(handler, out var innerHandler,
+            (originalRequest, responseOfOriginal),
             (upgradedRequest, responseOfUpgraded));
 
         response.Should().BeSameAs(responseOfUpgraded);
@@ -375,7 +375,7 @@ public class ReactiveAuthenticationHandlerTest
         provider.Setup(p => p.MatchesAsync(AnyRequest, AnyChallenge, AnyCT)).ReturnsAsync(matches);
         provider.Setup(p => p.UpgradeAsync(AnyRequest, AnyChallenge, AnyCT)).Callback((HttpRequestMessage r, Challenge c, CancellationToken ct) =>
         {
-            Console.WriteLine(  r.RequestUri);
+            Console.WriteLine(r.RequestUri);
             r.RequestUri = upgraded.RequestUri;
         }).Returns(() => Task.CompletedTask);
         provider.Setup(p => p.IsOkAsync(AnyResponse, AnyCT)).ReturnsAsync(isOk);
@@ -388,7 +388,7 @@ public class ReactiveAuthenticationHandlerTest
         var provider = new Mock<IAuthenticationProvider>();
 
         provider.Setup(p => p.MatchesAsync(AnyRequest, challenge, AnyCT)).ReturnsAsync(true);
-        provider.Setup(p => p.UpgradeAsync(AnyRequest, challenge, AnyCT)).Callback((HttpRequestMessage r, Challenge c, CancellationToken ct) => r.RequestUri = upgraded.RequestUri).Returns(()=>Task.CompletedTask);
+        provider.Setup(p => p.UpgradeAsync(AnyRequest, challenge, AnyCT)).Callback((HttpRequestMessage r, Challenge c, CancellationToken ct) => r.RequestUri = upgraded.RequestUri).Returns(() => Task.CompletedTask);
         provider.Setup(p => p.IsOkAsync(AnyResponse, AnyCT)).ReturnsAsync(isOk);
 
         return provider;

@@ -4,7 +4,7 @@ using Microsoft.Extensions.Caching.Memory;
 using OAuth;
 using ReactiveAuthentication;
 
-class FacebookAuthorizationCodeAuthenticationProvider(HttpClient client, IEnumerable<IScopeProvider> scopeProviders, IMemoryCache cache, IOptionsResolver<AuthorizationCodeOptions> optionsResolver) : 
+class FacebookAuthorizationCodeAuthenticationProvider(HttpClient client, IEnumerable<IScopeProvider> scopeProviders, IMemoryCache cache, IOptionsResolver<AuthorizationCodeOptions> optionsResolver) :
     AuthorizationCodeAuthenticationProvider(client, new FacebookAuthorizationCodeDicoveryClient(), scopeProviders, cache, optionsResolver)
 {
     public async override Task<bool> MatchesAsync(HttpRequestMessage request, Challenge _, CancellationToken __) =>

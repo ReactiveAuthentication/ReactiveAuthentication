@@ -20,7 +20,7 @@ internal class ContentReader(Stream stream) : IContentReader
         {
             list.Add(reader.ReadLine());
         }
-        
+
         return list;
     }
 
