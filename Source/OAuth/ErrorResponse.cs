@@ -4,7 +4,7 @@ using Microsoft.IdentityModel.Protocols.OpenIdConnect;
 using System;
 using System.Text.Json.Serialization;
 
-namespace OAuth;
+namespace ReactiveAuthentication.OAuth;
 
 // https://www.rfc-editor.org/rfc/rfc6749#section-5.2
 public record ErrorResponse(

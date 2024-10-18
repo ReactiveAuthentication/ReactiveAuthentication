@@ -1,8 +1,8 @@
 ﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
 
 using Microsoft.Extensions.Caching.Memory;
-using OAuth;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
+using ReactiveAuthentication.OAuth;
 
 class FacebookAuthorizationCodeAuthenticationProvider(HttpClient client, IEnumerable<IScopeProvider> scopeProviders, IMemoryCache cache, IOptionsResolver<AuthorizationCodeOptions> optionsResolver) :
     AuthorizationCodeAuthenticationProvider(client, new FacebookAuthorizationCodeDicoveryClient(), scopeProviders, cache, optionsResolver)

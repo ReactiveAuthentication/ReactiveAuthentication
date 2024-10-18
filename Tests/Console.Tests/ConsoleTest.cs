@@ -5,9 +5,9 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
-using OAuth;
 using Oidc;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
+using ReactiveAuthentication.OAuth;
 using System.Net;
 using Uma;
 using VDS.RDF;
@@ -35,7 +35,7 @@ public class ConsoleTest
         hostBuilder.Services.AddSingleton<IOptionsResolver<ServerResolverOptions>, DefaultOptionsResolver<ServerResolverOptions>>();
         hostBuilder.Services.AddSingleton<IServerResolver, ConfiguredServerResolver>();
         hostBuilder.Services.AddSingleton<ICredentialsResolver, ConfiguredCredentialsResolver>();
-        hostBuilder.Services.AddHttpClient<IDiscoveryClient, OAuth.DiscoveryClient>(nameof(OAuth.DiscoveryClient));
+        hostBuilder.Services.AddHttpClient<IDiscoveryClient, ReactiveAuthentication.OAuth.DiscoveryClient>(nameof(ReactiveAuthentication.OAuth.DiscoveryClient));
         hostBuilder.Services.AddHttpClient<Oidc.ITokenClient, Oidc.TokenClient>(nameof(Oidc.TokenClient));
 
         hostBuilder.Services.AddSingleton<IClaimTokenProvider, IdTokenClaimProvider>();

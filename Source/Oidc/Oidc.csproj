@@ -14,7 +14,7 @@
   <ItemGroup>
     <ProjectReference Include="..\DPoP\DPoP.csproj" />
     <ProjectReference Include="..\OAuth\OAuth.csproj" />
-    <ProjectReference Include="..\ReactiveAuthentication\ReactiveAuthentication.csproj" />
+    <ProjectReference Include="..\Handler\Handler.csproj" />
   </ItemGroup>
 
 </Project>

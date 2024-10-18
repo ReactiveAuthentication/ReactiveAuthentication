@@ -13,7 +13,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\Source\OAuth\OAuth.csproj" />
-    <ProjectReference Include="..\..\Source\ReactiveAuthentication\ReactiveAuthentication.csproj" />
+    <ProjectReference Include="..\..\Source\Handler\Handler.csproj" />
   </ItemGroup>
 
   <ItemGroup>

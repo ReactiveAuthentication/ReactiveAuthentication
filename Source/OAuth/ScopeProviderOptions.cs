@@ -2,7 +2,7 @@
 
 using System.Collections.Generic;
 
-namespace OAuth;
+namespace ReactiveAuthentication.OAuth;
 
 public class ScopeProviderOptions
 {

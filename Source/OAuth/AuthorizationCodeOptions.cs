@@ -6,7 +6,7 @@ using System.IO;
 using System.Net;
 using System.Threading.Tasks;
 
-namespace OAuth;
+namespace ReactiveAuthentication.OAuth;
 
 public class AuthorizationCodeOptions
 {

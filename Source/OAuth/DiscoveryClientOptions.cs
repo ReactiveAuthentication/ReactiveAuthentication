@@ -2,7 +2,7 @@
 
 using System;
 
-namespace OAuth;
+namespace ReactiveAuthentication.OAuth;
 
 public class DiscoveryClientOptions
 {

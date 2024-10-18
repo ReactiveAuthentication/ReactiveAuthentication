@@ -3,14 +3,13 @@
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
 using Moq.Protected;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
 using System.Linq.Expressions;
-using System.Net.Http.Headers;
 using System.Text.Json;
 using System.Text.Json.Nodes;
-using static OAuth.AuthorizationCodeAuthenticationProvider;
+using static ReactiveAuthentication.OAuth.AuthorizationCodeAuthenticationProvider;
 
-namespace OAuth.Tests;
+namespace ReactiveAuthentication.OAuth.Tests;
 
 [TestClass]
 public sealed class DeviceCodeAuthenticationProviderTest

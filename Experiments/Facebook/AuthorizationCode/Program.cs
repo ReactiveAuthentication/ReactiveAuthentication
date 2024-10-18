@@ -5,8 +5,8 @@ using FacebookGraphAuthorizationCode;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
-using OAuth;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
+using ReactiveAuthentication.OAuth;
 
 const string clientName = "reactive";
 

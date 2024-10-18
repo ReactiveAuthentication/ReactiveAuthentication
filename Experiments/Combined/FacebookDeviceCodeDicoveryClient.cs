@@ -1,7 +1,7 @@
 ﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
 
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
-using OAuth;
+using ReactiveAuthentication.OAuth;
 
 public class FacebookDeviceCodeDicoveryClient : IDiscoveryClient
 {

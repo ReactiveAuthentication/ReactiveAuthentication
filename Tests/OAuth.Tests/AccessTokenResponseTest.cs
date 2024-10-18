@@ -2,7 +2,7 @@
 
 using System.Reflection;
 
-namespace OAuth.Tests;
+namespace ReactiveAuthentication.OAuth.Tests;
 
 [TestClass]
 public class AccessTokenResponseTest

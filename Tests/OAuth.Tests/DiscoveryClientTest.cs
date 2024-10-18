@@ -7,7 +7,7 @@ using Microsoft.IdentityModel.Protocols.OpenIdConnect;
 using System.Diagnostics.CodeAnalysis;
 using System.Text.Json;
 
-namespace OAuth.Tests;
+namespace ReactiveAuthentication.OAuth.Tests;
 
 [TestClass]
 public sealed class DiscoveryClientTest

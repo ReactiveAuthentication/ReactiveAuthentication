@@ -2,7 +2,7 @@
 
 using Api;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
 using System;
 using System.Collections.Generic;
 using System.Net;
@@ -13,7 +13,7 @@ using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace OAuth;
+namespace ReactiveAuthentication.OAuth;
 
 public class ClientCredentialsAuthenticationProvider(HttpClient client, IDiscoveryClient discoveryClient, ICredentialsResolver credentialsResolver, IEnumerable<IScopeProvider> scopeProviders) : IAuthenticationProvider
 {

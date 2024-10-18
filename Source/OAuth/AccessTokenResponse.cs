@@ -4,7 +4,7 @@ using Microsoft.IdentityModel.Protocols.OpenIdConnect;
 using System;
 using System.Text.Json.Serialization;
 
-namespace OAuth;
+namespace ReactiveAuthentication.OAuth;
 
 public record AccessTokenResponse(
     [property: JsonPropertyName(OpenIdConnectParameterNames.AccessToken)] string AccessToken,

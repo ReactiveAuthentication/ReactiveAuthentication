@@ -3,7 +3,7 @@
 using Api;
 using Microsoft.Extensions.Caching.Memory;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
 using System;
 using System.Collections.Generic;
 using System.Net.Http;
@@ -14,7 +14,7 @@ using System.Threading.Tasks;
 using System.Web;
 using static System.Net.Mime.MediaTypeNames;
 
-namespace OAuth;
+namespace ReactiveAuthentication.OAuth;
 
 public class AuthorizationCodeAuthenticationProvider(HttpClient client, IDiscoveryClient discoveryClient, IEnumerable<IScopeProvider> scopeProviders, IMemoryCache cache, IOptionsResolver<AuthorizationCodeOptions> optionsResolver) : IAuthenticationProvider
 {

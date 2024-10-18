@@ -1,7 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <RootNamespace>ReactiveAuthentication</RootNamespace>
+    <RootNamespace>ReactiveAuthentication.Handler</RootNamespace>
+    <AssemblyName>ReactiveAuthentication.Handler</AssemblyName>
   </PropertyGroup>
 
   <ItemGroup>

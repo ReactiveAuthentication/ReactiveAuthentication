@@ -4,7 +4,7 @@ using Microsoft.Extensions.Logging;
 using System;
 using static Microsoft.Extensions.Logging.LogLevel;
 
-namespace ReactiveAuthentication;
+namespace ReactiveAuthentication.Handler;
 
 internal static partial class LoggerExtensions
 {

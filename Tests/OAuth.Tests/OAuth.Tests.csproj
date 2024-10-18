@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <RootNamespace>OAuth.Tests</RootNamespace>
+    <RootNamespace>ReactiveAuthentication.OAuth.Tests</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup>

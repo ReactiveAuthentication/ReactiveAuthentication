@@ -4,7 +4,7 @@ using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace ReactiveAuthentication;
+namespace ReactiveAuthentication.Handler;
 
 public interface IAuthenticationProvider
 {

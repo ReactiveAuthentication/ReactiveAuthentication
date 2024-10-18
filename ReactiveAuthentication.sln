@@ -19,7 +19,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source", "Source", "{BF8ACE
 		Source\Directory.Build.props = Source\Directory.Build.props
 	EndProjectSection
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ReactiveAuthentication", "Source\ReactiveAuthentication\ReactiveAuthentication.csproj", "{293E7B43-3199-4721-8A33-8CFA03330008}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Handler", "Source\Handler\Handler.csproj", "{293E7B43-3199-4721-8A33-8CFA03330008}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Oidc", "Source\Oidc\Oidc.csproj", "{C841D9F3-3858-4D7D-8213-D6FB46B00AAB}"
 EndProject

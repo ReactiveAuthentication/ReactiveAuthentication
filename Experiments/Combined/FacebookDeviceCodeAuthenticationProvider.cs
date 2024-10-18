@@ -1,8 +1,8 @@
 ﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
 
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
-using OAuth;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
+using ReactiveAuthentication.OAuth;
 using System.Net.Http.Json;
 using System.Text.Json.Serialization;
 using static FacebookDeviceCodeAuthenticationProvider.FacebookAccessTokenResponse;

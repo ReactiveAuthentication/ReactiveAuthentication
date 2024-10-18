@@ -2,7 +2,7 @@
 
 using Microsoft.Extensions.Caching.Memory;
 using Microsoft.Extensions.Options;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
 using System;
 using System.Net.Http;
 using System.Net.Http.Headers;

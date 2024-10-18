@@ -8,7 +8,7 @@ using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace ReactiveAuthentication;
+namespace ReactiveAuthentication.Handler;
 
 public class ReactiveAuthenticationHandler(IEnumerable<IAuthenticationProvider> authenticationProviders, IEnumerable<IChallengeResolver> challengeResolvers, IEnumerable<IRequestCacheKeyProvider> cacheKeyProviders, IMemoryCache? cache, ILogger<ReactiveAuthenticationHandler>? logger = default) : DelegatingHandler // TODO: Non-null logger
 {

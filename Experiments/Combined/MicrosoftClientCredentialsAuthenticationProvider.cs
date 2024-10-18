@@ -1,7 +1,7 @@
 ﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
 
-using OAuth;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
+using ReactiveAuthentication.OAuth;
 using System.Net;
 
 class MicrosoftClientCredentialsAuthenticationProvider(HttpClient client, IDiscoveryClient discoveryClient, ICredentialsResolver credentialsResolver, IEnumerable<IScopeProvider> scopeProviders) :

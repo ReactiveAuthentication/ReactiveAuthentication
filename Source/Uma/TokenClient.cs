@@ -3,7 +3,7 @@
 using Api;
 using DPoP;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
-using OAuth;
+using ReactiveAuthentication.OAuth;
 using System.Collections.Generic;
 using System.Net.Http;
 using System.Net.Http.Json;

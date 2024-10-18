@@ -3,7 +3,7 @@
 using System;
 using System.Diagnostics;
 
-namespace OAuth;
+namespace ReactiveAuthentication.OAuth;
 
 public class DeviceCodeOptions
 {

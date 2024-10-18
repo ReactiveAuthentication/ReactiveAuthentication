@@ -4,12 +4,11 @@ using Microsoft.Extensions.Caching.Memory;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
 using Moq.Protected;
-using ReactiveAuthentication;
-using System.Net.Http.Headers;
+using ReactiveAuthentication.Handler;
 using System.Text.Json;
-using static OAuth.AuthorizationCodeAuthenticationProvider;
+using static ReactiveAuthentication.OAuth.AuthorizationCodeAuthenticationProvider;
 
-namespace OAuth.Tests;
+namespace ReactiveAuthentication.OAuth.Tests;
 
 [TestClass]
 public sealed class AuthorizationCodeAuthenticationProviderTest

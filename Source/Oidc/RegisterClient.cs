@@ -1,7 +1,7 @@
 ﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
 
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
-using OAuth;
+using ReactiveAuthentication.OAuth;
 using System;
 using System.Net.Http;
 using System.Net.Http.Json;
@@ -19,7 +19,7 @@ public class RegisterClient(HttpClient client, IDiscoveryClient discoveryClient)
             RedirectUris: [redirectUri],
             GrantTypes: [OpenIdConnectGrantTypes.AuthorizationCode, OpenIdConnectGrantTypes.RefreshToken],
             ClientName: "ReactiveAuthentication",
-            TokenEndpointAuthMethod: OAuth.Vocabulary.ClientSecretPost);
+            TokenEndpointAuthMethod: ReactiveAuthentication.OAuth.Vocabulary.ClientSecretPost);
         var response = await client.PostAsJsonAsync(metadata.RegistrationEndpoint, content, cancellationToken).ConfigureAwait(false);
 
         return await response.Content.ReadFromJsonAsync<ClientRegistrationResponse>(cancellationToken);

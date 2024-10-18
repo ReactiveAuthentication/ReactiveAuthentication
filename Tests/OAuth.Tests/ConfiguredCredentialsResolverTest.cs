@@ -2,7 +2,7 @@
 
 using Microsoft.Extensions.Options;
 
-namespace OAuth.Tests;
+namespace ReactiveAuthentication.OAuth.Tests;
 
 [TestClass]
 public class ConfiguredCredentialsResolverTest

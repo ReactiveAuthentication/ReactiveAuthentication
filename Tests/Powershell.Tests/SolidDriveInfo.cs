@@ -5,8 +5,8 @@ using Microsoft.Extensions.Caching.Memory;
 using Microsoft.Extensions.Http.Logging;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
-using OAuth;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
+using ReactiveAuthentication.OAuth;
 using System.Management.Automation;
 
 namespace Powershell.Tests;

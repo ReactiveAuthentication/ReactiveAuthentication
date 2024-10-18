@@ -1,7 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <RootNamespace>OAuth</RootNamespace>
+    <RootNamespace>ReactiveAuthentication.OAuth</RootNamespace>
+    <AssemblyName>ReactiveAuthentication.OAuth</AssemblyName>
   </PropertyGroup>
 
   <ItemGroup>
@@ -13,7 +14,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\ReactiveAuthentication\ReactiveAuthentication.csproj" />
+    <ProjectReference Include="..\Handler\Handler.csproj" />
   </ItemGroup>
 
 </Project>

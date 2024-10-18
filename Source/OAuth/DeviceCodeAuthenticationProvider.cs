@@ -2,7 +2,7 @@
 
 using Api;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
-using ReactiveAuthentication;
+using ReactiveAuthentication.Handler;
 using System;
 using System.Collections.Generic;
 using System.Net.Http;
@@ -12,7 +12,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using static System.Net.Mime.MediaTypeNames;
 
-namespace OAuth;
+namespace ReactiveAuthentication.OAuth;
 
 public class DeviceCodeAuthenticationProvider(HttpClient client, IDiscoveryClient discoveryClient, IEnumerable<IScopeProvider> scopeProviders, IOptionsResolver<DeviceCodeOptions> optionsResolver) : IAuthenticationProvider
 {

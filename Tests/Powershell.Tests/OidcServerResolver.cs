@@ -1,6 +1,6 @@
 ﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
 
-using OAuth;
+using ReactiveAuthentication.OAuth;
 using System.Diagnostics.CodeAnalysis;
 
 namespace Powershell.Tests;

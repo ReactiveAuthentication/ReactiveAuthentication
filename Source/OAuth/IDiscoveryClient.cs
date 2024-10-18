@@ -5,7 +5,7 @@ using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace OAuth;
+namespace ReactiveAuthentication.OAuth;
 
 public interface IDiscoveryClient
 {

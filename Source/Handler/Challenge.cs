@@ -1,6 +1,6 @@
 ﻿// Licensed under the MIT License. See LICENSE in the project root for license information.
 
-namespace ReactiveAuthentication;
+namespace ReactiveAuthentication.Handler;
 
 public class Challenge
 {

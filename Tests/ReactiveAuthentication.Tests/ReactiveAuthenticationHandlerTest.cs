@@ -5,7 +5,7 @@ using Moq.Protected;
 using System.Linq.Expressions;
 using System.Net;
 
-namespace ReactiveAuthentication.Tests;
+namespace ReactiveAuthentication.Handler.Tests;
 
 [TestClass]
 public class ReactiveAuthenticationHandlerTest
