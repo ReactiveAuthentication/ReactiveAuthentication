@@ -8,13 +8,15 @@ dotnet_style_qualification_for_property = false
 dotnet_style_qualification_for_method = false
 dotnet_style_qualification_for_event = false
 
+# IDE0055: Fix formatting
+dotnet_diagnostic.IDE0055.severity = error
+
 # IDE0058: Remove unnecessary expression value
 dotnet_diagnostic.IDE0058.severity = none
 
 # IDE0073: Require file header
 file_header_template = Licensed under the MIT License. See LICENSE in the project root for license information.
 dotnet_diagnostic.IDE0073.severity = error
-dotnet_diagnostic.IDE0055.severity = error
 
 [*]
 insert_final_newline = true
