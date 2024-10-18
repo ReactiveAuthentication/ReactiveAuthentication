@@ -23,6 +23,11 @@ jobs:
         run: dotnet pack $GITHUB_WORKSPACE/src/Source/Handler/Handler.csproj --output nupkg -p:PackageVersion=$PACKAGE_VERSION
         env:
           PACKAGE_VERSION: ${{ github.event.release.tag_name }}
+
+      - name: Package OAuth project
+        run: dotnet pack $GITHUB_WORKSPACE/src/Source/OAuth/OAuth.csproj --output nupkg -p:PackageVersion=$PACKAGE_VERSION
+        env:
+          PACKAGE_VERSION: ${{ github.event.release.tag_name }}
       
       - name: Push packages to nuget
         run: dotnet nuget push "$GITHUB_WORKSPACE/nupkg/*.nupkg" -k "$NUGET_API_KEY" -s "https://api.nuget.org/v3/index.json"
