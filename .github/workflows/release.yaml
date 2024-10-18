@@ -1,0 +1,26 @@
+name: Release
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Package Handler project
+        run: dotnet pack ~/Source/Handler/Handler.csproj --output nupkg -p:PackageVersion=$PACKAGE_VERSION
+        env:
+          PACKAGE_VERSION: ${{ github.event.release.tag_name }}
+      
+      - name: Push packages to nuget
+        run: dotnet nuget push "nupkg/*.nupkg" -k "$NUGET_API_KEY"
+        env:
+          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
