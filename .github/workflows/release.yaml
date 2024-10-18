@@ -7,6 +7,7 @@ on:
 
 jobs:
   package:
+    name: Package ${{ matrix.project }}
     runs-on: ubuntu-latest
     strategy:
       matrix:
@@ -20,15 +21,14 @@ jobs:
         uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 8.0.x
-          cache: true
 
-      - name: Package Handler project
+      - name: Package project
         run: dotnet pack $GITHUB_WORKSPACE/src/Source/$PROJECT_NAME --output nupkg -p:PackageVersion=$PACKAGE_VERSION
         env:
           PACKAGE_VERSION: ${{ github.event.release.tag_name }}
           PROJECT_NAME: ${{ matrix.project }}
       
-      - name: Push packages to nuget
+      - name: Push package to nuget
         run: dotnet nuget push "$GITHUB_WORKSPACE/nupkg/*.nupkg" -k "$NUGET_API_KEY"
         env:
           NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
