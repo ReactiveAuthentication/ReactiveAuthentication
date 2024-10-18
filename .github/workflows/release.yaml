@@ -13,6 +13,8 @@ jobs:
         project: ["Handler/Handler.csproj"]
     steps:
       - uses: actions/checkout@v4
+        with:
+          path: src
 
       - name: Setup .NET
         uses: actions/setup-dotnet@v4
@@ -20,7 +22,7 @@ jobs:
           dotnet-version: 8.0.x
 
       - name: Package Handler project
-        run: dotnet pack ~/ReactiveAuthentication/ReactiveAuthentication/Source/$PROJECT_NAME --output nupkg -p:PackageVersion=$PACKAGE_VERSION
+        run: dotnet pack $GITHUB_WORKSPACE/src/Source/$PROJECT_NAME --output nupkg -p:PackageVersion=$PACKAGE_VERSION
         env:
           PACKAGE_VERSION: ${{ github.event.release.tag_name }}
           PROJECT_NAME: ${{ matrix.project }}
