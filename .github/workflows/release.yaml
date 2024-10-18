@@ -1,4 +1,5 @@
 name: Release
+run-name: Release ${{ github.event.release.tag_name }}
 
 on:
   release:
@@ -7,6 +8,9 @@ on:
 jobs:
   package:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        project: ["Handler/Handler.csproj"]
     steps:
       - uses: actions/checkout@v4
 
@@ -16,9 +20,10 @@ jobs:
           dotnet-version: 8.0.x
 
       - name: Package Handler project
-        run: dotnet pack ~/Source/Handler/Handler.csproj --output nupkg -p:PackageVersion=$PACKAGE_VERSION
+        run: dotnet pack ~/ReactiveAuthentication/ReactiveAuthentication/Source/$PROJECT_NAME --output nupkg -p:PackageVersion=$PACKAGE_VERSION
         env:
           PACKAGE_VERSION: ${{ github.event.release.tag_name }}
+          PROJECT_NAME: ${{ matrix.project }}
       
       - name: Push packages to nuget
         run: dotnet nuget push "nupkg/*.nupkg" -k "$NUGET_API_KEY"
