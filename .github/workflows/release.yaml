@@ -7,11 +7,8 @@ on:
 
 jobs:
   package:
-    name: Package ${{ matrix.project }}
+    name: Package
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        project: ["Handler/Handler.csproj"]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,13 +19,12 @@ jobs:
         with:
           dotnet-version: 8.0.x
 
-      - name: Package project
-        run: dotnet pack $GITHUB_WORKSPACE/src/Source/$PROJECT_NAME --output nupkg -p:PackageVersion=$PACKAGE_VERSION
+      - name: Package Handler project
+        run: dotnet pack $GITHUB_WORKSPACE/src/Source/Handler/Handler.csproj --output nupkg -p:PackageVersion=$PACKAGE_VERSION
         env:
           PACKAGE_VERSION: ${{ github.event.release.tag_name }}
-          PROJECT_NAME: ${{ matrix.project }}
       
-      - name: Push package to nuget
-        run: dotnet nuget push "$GITHUB_WORKSPACE/nupkg/*.nupkg" -k "$NUGET_API_KEY"
+      - name: Push packages to nuget
+        run: dotnet nuget push "$GITHUB_WORKSPACE/nupkg/*.nupkg" -k "$NUGET_API_KEY" -s "https://api.nuget.org/v3/index.json"
         env:
           NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
