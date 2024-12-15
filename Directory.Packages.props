@@ -33,6 +33,6 @@
     <PackageVersion Include="System.Management.Automation" Version="7.4.5" />
     <PackageVersion Include="System.Net.Http.Json" Version="8.0.1" />
     <PackageVersion Include="System.Text.Json" Version="8.0.5" />
-    <PackageVersion Include="WireMock.Net" Version="1.6.6" />
+    <PackageVersion Include="WireMock.Net" Version="1.6.9" />
   </ItemGroup>
 </Project>
