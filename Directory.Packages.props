@@ -24,7 +24,7 @@
     <PackageVersion Include="Microsoft.PowerShell.Commands.Diagnostics" Version="7.4.5" />
     <PackageVersion Include="Microsoft.PowerShell.Commands.Management" Version="7.4.5" />
     <PackageVersion Include="Microsoft.PowerShell.Commands.Utility" Version="7.4.6" />
-    <PackageVersion Include="Microsoft.PowerShell.ConsoleHost" Version="7.4.5" />
+    <PackageVersion Include="Microsoft.PowerShell.ConsoleHost" Version="7.4.6" />
     <PackageVersion Include="Microsoft.WSMan.Management" Version="7.4.5" />
     <PackageVersion Include="Moq" Version="4.20.72" />
     <PackageVersion Include="MSTest.TestAdapter" Version="3.6.4" />
